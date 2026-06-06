@@ -1,0 +1,39 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg
+*.egg-info/
+dist/
+build/
+*.manifest
+*.spec
+*.log
+*.pot
+*.mo
+*.db
+*.sqlite3
+
+# Django
+backend/venv/
+backend/.env
+backend/staticfiles/
+backend/media/
+
+# Node / Vite / React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# General
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.swp
+*.swo
+.vscode/
+.idea/

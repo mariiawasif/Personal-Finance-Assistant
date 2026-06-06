@@ -1,0 +1,213 @@
+date,description,amount,type,category,merchant
+2026-06-06,Purchase at Whole Foods,145.98,debit,Groceries,Whole Foods
+2026-06-04,Purchase at Target,39.27,debit,Groceries,Target
+2026-06-01,Salary Deposit,2500.00,credit,Income,Employer Inc
+2026-05-31,Purchase at Amazon,105.60,debit,Shopping,Amazon
+2026-05-30,Purchase at Steam,142.06,debit,Entertainment,Steam
+2026-05-28,Purchase at CVS,171.34,debit,Health,CVS
+2026-05-28,Purchase at Uber Eats,40.02,debit,Dining,Uber Eats
+2026-05-28,Purchase at Chipotle,64.24,debit,Dining,Chipotle
+2026-05-27,Purchase at MTA,291.09,debit,Transport,MTA
+2026-05-26,Purchase at Safeway,100.36,debit,Groceries,Safeway
+2026-05-25,Purchase at Whole Foods,120.99,debit,Groceries,Whole Foods
+2026-05-24,Purchase at Best Buy,170.68,debit,Shopping,Best Buy
+2026-05-24,Purchase at Comcast,99.34,debit,Utilities,Comcast
+2026-05-23,Purchase at Steam,187.49,debit,Entertainment,Steam
+2026-05-22,Purchase at Doctor's Office,109.57,debit,Health,Doctor's Office
+2026-05-22,Purchase at Steam,134.80,debit,Entertainment,Steam
+2026-05-21,Purchase at Walmart,37.27,debit,Shopping,Walmart
+2026-05-20,Purchase at PG&E,71.23,debit,Utilities,PG&E
+2026-05-20,Purchase at Spotify,9.99,debit,Subscriptions,Spotify
+2026-05-19,Purchase at Shell,210.26,debit,Transport,Shell
+2026-05-19,Purchase at Apple Store,115.81,debit,Shopping,Apple Store
+2026-05-17,Purchase at Amazon,247.49,debit,Shopping,Amazon
+2026-05-17,Purchase at Chevron,38.52,debit,Transport,Chevron
+2026-05-17,Purchase at CVS,85.09,debit,Health,CVS
+2026-05-17,Purchase at AMC Theaters,296.78,debit,Entertainment,AMC Theaters
+2026-05-16,Purchase at Ticketmaster,80.67,debit,Entertainment,Ticketmaster
+2026-05-16,Purchase at Water Bill,111.83,debit,Utilities,Water Bill
+2026-05-15,Salary Deposit,2500.00,credit,Income,Employer Inc
+2026-05-15,Purchase at Spotify,14.99,debit,Subscriptions,Spotify
+2026-05-14,Purchase at Uber Eats,34.98,debit,Dining,Uber Eats
+2026-05-13,Purchase at Uber,201.69,debit,Transport,Uber
+2026-05-12,Purchase at Doctor's Office,244.98,debit,Health,Doctor's Office
+2026-05-12,Purchase at Amazon,85.51,debit,Shopping,Amazon
+2026-05-09,Purchase at Apple Store,162.29,debit,Shopping,Apple Store
+2026-05-09,Purchase at PG&E,165.25,debit,Utilities,PG&E
+2026-05-09,Purchase at Apple Store,217.45,debit,Shopping,Apple Store
+2026-05-07,Purchase at Steam,259.29,debit,Entertainment,Steam
+2026-05-05,Purchase at Chipotle,24.95,debit,Dining,Chipotle
+2026-05-04,Purchase at PG&E,153.78,debit,Utilities,PG&E
+2026-05-03,Purchase at Walgreens,65.14,debit,Health,Walgreens
+2026-05-03,Purchase at Walmart,199.69,debit,Shopping,Walmart
+2026-05-03,Purchase at Starbucks,39.73,debit,Dining,Starbucks
+2026-05-01,Salary Deposit,2500.00,credit,Income,Employer Inc
+2026-05-01,Purchase at Steam,204.45,debit,Entertainment,Steam
+2026-05-01,Purchase at Netflix,9.99,debit,Subscriptions,Netflix
+2026-05-01,Purchase at Gym Membership,9.99,debit,Subscriptions,Gym Membership
+2026-04-27,Purchase at Safeway,93.02,debit,Groceries,Safeway
+2026-04-26,Purchase at Doctor's Office,126.94,debit,Health,Doctor's Office
+2026-04-26,Purchase at CVS,176.47,debit,Health,CVS
+2026-04-26,Purchase at PG&E,134.82,debit,Utilities,PG&E
+2026-04-24,Purchase at Lyft,78.18,debit,Transport,Lyft
+2026-04-24,Purchase at AMC Theaters,53.24,debit,Entertainment,AMC Theaters
+2026-04-23,Purchase at Best Buy,284.52,debit,Shopping,Best Buy
+2026-04-22,Purchase at Steam,296.60,debit,Entertainment,Steam
+2026-04-21,Purchase at Amazon,36.70,debit,Shopping,Amazon
+2026-04-21,Purchase at Chipotle,25.66,debit,Dining,Chipotle
+2026-04-19,Purchase at Doctor's Office,23.92,debit,Health,Doctor's Office
+2026-04-18,Purchase at Chevron,289.34,debit,Transport,Chevron
+2026-04-17,Purchase at PG&E,188.45,debit,Utilities,PG&E
+2026-04-15,Salary Deposit,2500.00,credit,Income,Employer Inc
+2026-04-15,Purchase at Spotify,14.99,debit,Subscriptions,Spotify
+2026-04-15,Purchase at Spotify,9.99,debit,Subscriptions,Spotify
+2026-04-13,Purchase at Shell,221.48,debit,Transport,Shell
+2026-04-12,Purchase at Local Restaurant,18.74,debit,Dining,Local Restaurant
+2026-04-12,Purchase at Local Restaurant,68.23,debit,Dining,Local Restaurant
+2026-04-11,Purchase at AMC Theaters,216.76,debit,Entertainment,AMC Theaters
+2026-04-10,Purchase at Comcast,69.91,debit,Utilities,Comcast
+2026-04-09,Purchase at Shell,46.66,debit,Transport,Shell
+2026-04-09,Purchase at Ticketmaster,261.58,debit,Entertainment,Ticketmaster
+2026-04-08,Purchase at Steam,64.40,debit,Entertainment,Steam
+2026-04-06,Purchase at Local Restaurant,38.24,debit,Dining,Local Restaurant
+2026-04-05,Purchase at Trader Joe's,128.63,debit,Groceries,Trader Joe's
+2026-04-04,Purchase at Doctor's Office,144.12,debit,Health,Doctor's Office
+2026-04-02,Purchase at AMC Theaters,28.05,debit,Entertainment,AMC Theaters
+2026-04-02,Purchase at Whole Foods,117.55,debit,Groceries,Whole Foods
+2026-04-01,Salary Deposit,2500.00,credit,Income,Employer Inc
+2026-04-01,Purchase at Safeway,89.71,debit,Groceries,Safeway
+2026-04-01,Purchase at Water Bill,100.16,debit,Utilities,Water Bill
+2026-04-01,Purchase at Apple Store,263.31,debit,Shopping,Apple Store
+2026-04-01,Purchase at CVS,75.52,debit,Health,CVS
+2026-03-30,Purchase at Whole Foods,129.29,debit,Groceries,Whole Foods
+2026-03-30,Purchase at Water Bill,164.73,debit,Utilities,Water Bill
+2026-03-29,Purchase at Safeway,93.78,debit,Groceries,Safeway
+2026-03-24,Purchase at Chipotle,70.01,debit,Dining,Chipotle
+2026-03-24,Purchase at Water Bill,140.46,debit,Utilities,Water Bill
+2026-03-22,Purchase at Apple Store,100.64,debit,Shopping,Apple Store
+2026-03-21,Purchase at CVS,86.62,debit,Health,CVS
+2026-03-21,Purchase at PG&E,155.21,debit,Utilities,PG&E
+2026-03-20,Purchase at Amazon Prime,9.99,debit,Subscriptions,Amazon Prime
+2026-03-20,Purchase at Gym Membership,119.99,debit,Subscriptions,Gym Membership
+2026-03-20,Purchase at PG&E,143.95,debit,Utilities,PG&E
+2026-03-20,Purchase at Spotify,119.99,debit,Subscriptions,Spotify
+2026-03-19,Purchase at Apple Store,125.82,debit,Shopping,Apple Store
+2026-03-19,Purchase at Walgreens,215.21,debit,Health,Walgreens
+2026-03-18,Purchase at Uber,28.65,debit,Transport,Uber
+2026-03-18,Purchase at Walgreens,254.17,debit,Health,Walgreens
+2026-03-17,Purchase at PG&E,72.63,debit,Utilities,PG&E
+2026-03-17,Purchase at Steam,143.15,debit,Entertainment,Steam
+2026-03-15,Salary Deposit,2500.00,credit,Income,Employer Inc
+2026-03-15,Purchase at Gym Membership,9.99,debit,Subscriptions,Gym Membership
+2026-03-14,Purchase at Uber,249.50,debit,Transport,Uber
+2026-03-12,Purchase at CVS,202.58,debit,Health,CVS
+2026-03-11,Purchase at Lyft,24.21,debit,Transport,Lyft
+2026-03-11,Purchase at Safeway,146.19,debit,Groceries,Safeway
+2026-03-08,Purchase at Lyft,36.78,debit,Transport,Lyft
+2026-03-08,Purchase at AMC Theaters,245.97,debit,Entertainment,AMC Theaters
+2026-03-07,Purchase at Steam,130.36,debit,Entertainment,Steam
+2026-03-06,Purchase at MTA,104.02,debit,Transport,MTA
+2026-03-06,Purchase at Best Buy,18.66,debit,Shopping,Best Buy
+2026-03-05,Purchase at CVS,81.30,debit,Health,CVS
+2026-03-04,Purchase at AMC Theaters,95.53,debit,Entertainment,AMC Theaters
+2026-03-02,Purchase at Trader Joe's,101.58,debit,Groceries,Trader Joe's
+2026-03-01,Salary Deposit,2500.00,credit,Income,Employer Inc
+2026-03-01,Purchase at Gym Membership,14.99,debit,Subscriptions,Gym Membership
+2026-03-01,Purchase at Gym Membership,119.99,debit,Subscriptions,Gym Membership
+2026-02-26,Purchase at Target,85.63,debit,Groceries,Target
+2026-02-25,Purchase at Comcast,193.23,debit,Utilities,Comcast
+2026-02-24,Purchase at Doctor's Office,205.81,debit,Health,Doctor's Office
+2026-02-23,Purchase at Comcast,179.78,debit,Utilities,Comcast
+2026-02-22,Purchase at Starbucks,70.30,debit,Dining,Starbucks
+2026-02-21,Purchase at Chipotle,32.76,debit,Dining,Chipotle
+2026-02-20,Purchase at Spotify,14.99,debit,Subscriptions,Spotify
+2026-02-20,Purchase at Starbucks,56.39,debit,Dining,Starbucks
+2026-02-20,Purchase at Gym Membership,49.99,debit,Subscriptions,Gym Membership
+2026-02-19,Purchase at Lyft,99.03,debit,Transport,Lyft
+2026-02-18,Purchase at Chipotle,50.85,debit,Dining,Chipotle
+2026-02-16,Purchase at Chipotle,52.30,debit,Dining,Chipotle
+2026-02-16,Purchase at Best Buy,239.69,debit,Shopping,Best Buy
+2026-02-15,Salary Deposit,2500.00,credit,Income,Employer Inc
+2026-02-15,Purchase at Spotify,119.99,debit,Subscriptions,Spotify
+2026-02-14,Purchase at Lyft,207.09,debit,Transport,Lyft
+2026-02-13,Purchase at AMC Theaters,139.99,debit,Entertainment,AMC Theaters
+2026-02-12,Purchase at Local Restaurant,60.56,debit,Dining,Local Restaurant
+2026-02-11,Purchase at Best Buy,266.65,debit,Shopping,Best Buy
+2026-02-10,Purchase at Steam,182.52,debit,Entertainment,Steam
+2026-02-06,Purchase at Walgreens,75.69,debit,Health,Walgreens
+2026-02-06,Purchase at Starbucks,10.61,debit,Dining,Starbucks
+2026-02-04,Purchase at Uber,276.62,debit,Transport,Uber
+2026-02-03,Purchase at Shell,93.62,debit,Transport,Shell
+2026-02-02,Purchase at Water Bill,176.59,debit,Utilities,Water Bill
+2026-02-01,Salary Deposit,2500.00,credit,Income,Employer Inc
+2026-02-01,Purchase at Amazon Prime,9.99,debit,Subscriptions,Amazon Prime
+2026-02-01,Purchase at Netflix,14.99,debit,Subscriptions,Netflix
+2026-02-01,Purchase at CVS,202.72,debit,Health,CVS
+2026-02-01,Purchase at Spotify,14.99,debit,Subscriptions,Spotify
+2026-02-01,Purchase at Netflix,119.99,debit,Subscriptions,Netflix
+2026-01-31,Purchase at Ticketmaster,142.45,debit,Entertainment,Ticketmaster
+2026-01-31,Purchase at Trader Joe's,45.16,debit,Groceries,Trader Joe's
+2026-01-30,Purchase at Walgreens,147.41,debit,Health,Walgreens
+2026-01-29,Purchase at Best Buy,294.12,debit,Shopping,Best Buy
+2026-01-29,Purchase at Apple Store,150.68,debit,Shopping,Apple Store
+2026-01-29,Purchase at Walgreens,40.25,debit,Health,Walgreens
+2026-01-28,Purchase at Walmart,227.57,debit,Shopping,Walmart
+2026-01-28,Purchase at Starbucks,60.50,debit,Dining,Starbucks
+2026-01-22,Purchase at Ticketmaster,183.63,debit,Entertainment,Ticketmaster
+2026-01-22,Purchase at Uber Eats,77.81,debit,Dining,Uber Eats
+2026-01-22,Purchase at Walgreens,197.21,debit,Health,Walgreens
+2026-01-20,Purchase at Amazon Prime,9.99,debit,Subscriptions,Amazon Prime
+2026-01-17,Purchase at Chevron,217.23,debit,Transport,Chevron
+2026-01-17,Purchase at MTA,73.37,debit,Transport,MTA
+2026-01-15,Salary Deposit,2500.00,credit,Income,Employer Inc
+2026-01-15,Purchase at Chipotle,25.16,debit,Dining,Chipotle
+2026-01-15,Purchase at Doctor's Office,227.36,debit,Health,Doctor's Office
+2026-01-14,Purchase at Comcast,104.91,debit,Utilities,Comcast
+2026-01-14,Purchase at Water Bill,187.03,debit,Utilities,Water Bill
+2026-01-14,Purchase at Lyft,61.59,debit,Transport,Lyft
+2026-01-12,Purchase at Walgreens,177.98,debit,Health,Walgreens
+2026-01-12,Purchase at Chipotle,57.45,debit,Dining,Chipotle
+2026-01-11,Purchase at Walgreens,214.19,debit,Health,Walgreens
+2026-01-11,Purchase at Ticketmaster,174.92,debit,Entertainment,Ticketmaster
+2026-01-11,Purchase at Water Bill,166.61,debit,Utilities,Water Bill
+2026-01-10,Purchase at Chipotle,58.43,debit,Dining,Chipotle
+2026-01-09,Purchase at Local Restaurant,39.00,debit,Dining,Local Restaurant
+2026-01-07,Purchase at Walgreens,219.37,debit,Health,Walgreens
+2026-01-06,Purchase at Amazon,232.64,debit,Shopping,Amazon
+2026-01-05,Purchase at Shell,82.13,debit,Transport,Shell
+2026-01-05,Purchase at Starbucks,36.25,debit,Dining,Starbucks
+2026-01-03,Purchase at Ticketmaster,107.71,debit,Entertainment,Ticketmaster
+2026-01-01,Salary Deposit,2500.00,credit,Income,Employer Inc
+2026-01-01,Purchase at Gym Membership,9.99,debit,Subscriptions,Gym Membership
+2025-12-30,Purchase at Whole Foods,73.29,debit,Groceries,Whole Foods
+2025-12-30,Purchase at Water Bill,86.24,debit,Utilities,Water Bill
+2025-12-28,Purchase at Doctor's Office,284.17,debit,Health,Doctor's Office
+2025-12-27,Purchase at Steam,229.58,debit,Entertainment,Steam
+2025-12-26,Purchase at Walmart,24.98,debit,Shopping,Walmart
+2025-12-26,Purchase at Ticketmaster,269.40,debit,Entertainment,Ticketmaster
+2025-12-25,Purchase at Water Bill,179.90,debit,Utilities,Water Bill
+2025-12-22,Purchase at Safeway,127.18,debit,Groceries,Safeway
+2025-12-22,Purchase at Steam,285.22,debit,Entertainment,Steam
+2025-12-20,Purchase at Gym Membership,49.99,debit,Subscriptions,Gym Membership
+2025-12-20,Purchase at Netflix,119.99,debit,Subscriptions,Netflix
+2025-12-20,Purchase at Gym Membership,14.99,debit,Subscriptions,Gym Membership
+2025-12-20,Purchase at Amazon Prime,14.99,debit,Subscriptions,Amazon Prime
+2025-12-20,Purchase at Best Buy,27.35,debit,Shopping,Best Buy
+2025-12-19,Purchase at Comcast,177.21,debit,Utilities,Comcast
+2025-12-19,Purchase at AMC Theaters,241.55,debit,Entertainment,AMC Theaters
+2025-12-19,Purchase at Water Bill,89.60,debit,Utilities,Water Bill
+2025-12-19,Purchase at PG&E,172.79,debit,Utilities,PG&E
+2025-12-17,Purchase at Ticketmaster,121.49,debit,Entertainment,Ticketmaster
+2025-12-15,Salary Deposit,2500.00,credit,Income,Employer Inc
+2025-12-15,Purchase at Gym Membership,14.99,debit,Subscriptions,Gym Membership
+2025-12-15,Purchase at Spotify,119.99,debit,Subscriptions,Spotify
+2025-12-15,Purchase at Netflix,9.99,debit,Subscriptions,Netflix
+2025-12-11,Purchase at Comcast,148.55,debit,Utilities,Comcast
+2025-12-10,Purchase at AMC Theaters,115.22,debit,Entertainment,AMC Theaters
+2025-12-10,Purchase at Lyft,19.57,debit,Transport,Lyft
+2025-12-10,Purchase at Target,47.78,debit,Groceries,Target
+2025-12-10,Purchase at Starbucks,29.71,debit,Dining,Starbucks
+2025-12-09,Purchase at Whole Foods,145.93,debit,Groceries,Whole Foods
+2025-12-09,Purchase at Shell,264.92,debit,Transport,Shell
+2025-12-01,Purchase at Netflix,119.99,debit,Subscriptions,Netflix
+2025-12-01,Purchase at Gym Membership,9.99,debit,Subscriptions,Gym Membership
